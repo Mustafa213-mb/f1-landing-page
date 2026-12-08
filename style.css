@@ -118,6 +118,7 @@ body {
     width: 80%;
     overflow: hidden;
     position: relative;
+    align-items: center;
 }
 
 .text-content #large-text h1 {
@@ -129,6 +130,7 @@ body {
     position: absolute;
     top: 100%;
     left: 0%;
+    align-items: center;
 }
 .text-content #large-text h1:nth-child(1){
     top: 0;
